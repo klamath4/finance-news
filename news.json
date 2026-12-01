@@ -1,0 +1,571 @@
+{
+ "updated": "2026-12-01T10:29:34.753Z",
+ "source": "Google 뉴스 지역판 검색",
+ "mode": "auto",
+ "focus": "회계·세무·Finance·경영·화장품 산업 (정치 기사 제외)",
+ "note": "키워드 규칙으로 자동 분류 · 해외 기사는 원문 제목과 번역 링크로 표시",
+ "regions": {
+  "kr": {
+   "items": [
+    {
+     "title": "우치공원 동물 번식기록 59건 누락·지연···공사·회계 관리도 부실",
+     "cat": "회계",
+     "source": "무등일보",
+     "pub": "2026-12-01T10:14:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yS1RVM2UyRFpYVXNnU2hwNHdpeU10X2hOSzhSakQycnRnTGRoU1cyQ0JBT1RGWWJuUlBuUWd0dzBhN3hrNHJVa3ExYm9lczBDY19BZUF3?oc=5"
+    },
+    {
+     "title": "용인시, JTX 사업비 부담 낮춘다.. ‘부가세 감면 길’ 열려",
+     "cat": "세무",
+     "source": "스포츠동아",
+     "pub": "2026-12-01T10:12:12.000Z",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XcFMza2gzNmFQY3JnOTZGaTNqZEItRFhBczhzWkZLTzk0QzNCQTRnNVdHRC0zVGx4RGRJTUQ3YnQzazFsT2NEcmhGa0R1Z0Vob19Selh5YzVzTFFaZDVtMWR3UUpMclk5QkItVV96RTVEdw?oc=5"
+    },
+    {
+     "title": "정부 \"가상자산, 주식과 달리 기업 자금조달 기능 없어...차이 존재\"",
+     "cat": "Finance",
+     "source": "디지털애셋",
+     "pub": "2026-12-01T10:07:04.000Z",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVWTIteVVkWEVuUW1GUnBsdDlRejBabWVuWGZLbzNnVC1LeDRNbUNXcm0xWXRjY1pvbkQxQUxvVjVpa1k4MTFXT3JmTEdfbGtXMUxvcEdzTE5TOXRhd09ONk12X0MwS3ZKYmU1aXpueHNIdw?oc=5"
+    },
+    {
+     "title": "부산 금정지역세무사회, 금정구청과 고향사랑기부제 활성화 ‘맞손’",
+     "cat": "세무",
+     "source": "조세금융신문",
+     "pub": "2026-12-01T09:56:26.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LcEdPenROYkhpSU84RkUtNjJGdmZtejZFMkFuZ1h2WWR0YTA0Tk1KZllkcTBfdkw4MXpzNVFtQ09tZU83c2hXUDRvNktSU2pnVC1oUkNlQ2xlODhuS1pCUg?oc=5"
+    },
+    {
+     "title": "실적발표: Greencore, 2026 회계연도 하반기 이익 급증…통합 작업 가속",
+     "cat": "회계",
+     "source": "Investing.com 한국어",
+     "pub": "2026-12-01T09:52:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PS0NlbEpEVkEyT3FyamstVU92c3RwRURjZndseW5QS1BPZmMwcGxyUE44TzE4RmpSYmZKRndwbjFyYmFmLVNadzRCNFFzSl9ldmR2djJ0Nk42WEkySjVMUFRUbWVaQkUzOFE0V0RRQQ?oc=5"
+    },
+    {
+     "title": "세무사회, 불법 세무대리·오인광고에 칼 빼든다...세무사제도수호센터 TF 상시화 추진",
+     "cat": "세무",
+     "source": "세무사신문",
+     "pub": "2026-12-01T09:43:54.000Z",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHTDUyeTJaUVVBOFRqVTd4TjRYUUJWUjdoM2ZTcFFuN1VqMHRDbGRFcHdOcTlFWUdvaWFlamF6ODNENnpwR2FtdFNsbjg5T3dNZTVtZXNSY2ZrS1hhVmlDSDNwQlFzUXRTMTBqMg?oc=5"
+    },
+    {
+     "title": "증안펀드 확대 합의…은행권 유동성 부담 커지나",
+     "cat": "Finance",
+     "source": "서울경제TV",
+     "pub": "2026-12-01T09:41:05.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wN2k0bDZEcHNkN2dCOWcycE0ySUxPY0o2T2VkbjNPSHAxcG1Bamc2VENCQ3MwNC1iTXZHWm1xYmFPT3BlQnpmY3dTMHFzQnVZaWMtRU81V3FjRFBzUHJtRHZLWFM?oc=5"
+    },
+    {
+     "title": "섬산련, 베트남 부가세 400억 피해 해소 촉구",
+     "cat": "세무",
+     "source": "한국섬유신문",
+     "pub": "2026-12-01T09:40:35.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4UWl2VW9mS3Q5aUVDQWkzME5mWmMzY05wQjVWX3loNEYzRUkzWUVjUDJOME9WQ1l2SVNqY0Zab1NjOXNtb2o5d1B2a3hHSkZyQ3RobGdCQUpMYnNwWWhfbGFWVW01WS1G?oc=5"
+    },
+    {
+     "title": "식약처, 화장품 안전성 평가 지원체계 구축",
+     "cat": "화장품",
+     "source": "코스모닝",
+     "pub": "2026-12-01T09:29:36.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HMF9MMlFXWUgyQjVSUFVjbXg3QjFWdTR1aWNlbl91aVBSU3dvSzlTTl9Cb1RsNXhPVWQwM0JXU3pKREVXdVBPVDRENVk5N1NGT2kwVXVFM000QlRoZU43eElRRQ?oc=5"
+    },
+    {
+     "title": "“회계상 제조원가도 인정 못받아”…정유업계 소송전 불가피할 듯",
+     "cat": "회계",
+     "source": "서울경제",
+     "pub": "2026-12-01T09:29:03.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKeVpoUFdDRGFnNm1UUUxkZUZCVVhHZGZ1RndmbjhnVFR2aG5HbVF1TERFM0tRU3Zyc01HVm1TTUR3Y1NmcDFoTVF2NEJFWkRvZEHSAVNBVV95cUxPQ2NadER4TS12M2FNaFN6SXdOTU10UTFTMUhRZHpsV2FMbDRYSVhaMGU5YjFYNE85Z3U2anFtbmdmcDVXb3VUYkxkNElJakpJbXlJMA?oc=5"
+    },
+    {
+     "title": "브라질 시메드, GDK코스메틱스 손잡고 K뷰티 190억 전격 베팅",
+     "cat": "화장품",
+     "source": "한국신용신문",
+     "pub": "2026-12-01T09:27:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TUW9KUUpzS2VKMTlmTm83cm5KckpMTWFwNjA2RkphWjktQXRaUnJXWXd0ZVdPSU1wWDJta2xWMkxQMWZpRnF2SHpWdVBLaG9TX25Jd3pDT05BM3hEa1hZS2Z1VDJJNjdyU1Nn?oc=5"
+    },
+    {
+     "title": "[특징주] 에이피알(278470), 해외 흥행·인수 호재…기대 웃도는 실적 가능성",
+     "cat": "화장품",
+     "source": "인천일보",
+     "pub": "2026-12-01T09:25:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xNTAzTThFNktDQVhVVkE1R195QWx2MkxxajQ0by1JSzF0V0ZuWlZhRW5JcFN6d3VKUGVKTGlpbW5oQmJGSFJLSi1CUkotVGtkTW1oQmtIM01QSmpGd1E3bDlremtYRXZkRzE4cUZpVUI?oc=5"
+    },
+    {
+     "title": "기준금리 올랐지만…유동성에 갈린 은행권 예금 전략",
+     "cat": "Finance",
+     "source": "대전일보",
+     "pub": "2026-12-01T09:19:36.000Z",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SU1FlSWV2UnpCUGlWV0tYdWFZQXczaUI0eDRHYjI2cV9NdG41empFcXkwM1lNbWk2UllIanZrbVBsWGZjQXhyVEdqdV9HTkx0V0hjOHZwaXBiemJycDZVeEdoSm9VZWhMRWNmMGo0NNIBc0FVX3lxTE9YcEJJTU9fSnZlUndYazZDRC1aY1RndEE4SDJVaG9DYjQ2UFBwVlRtdTlSUy1kRU1yUjFLcTBiVUo2MW5YSmRUWmJPMUIyY2UwS3FRRk5JOXowZ094cG5rY0Z6MlFKWUpqUnNuTlBXMDJkY0U?oc=5"
+    },
+    {
+     "title": "[속보] 씨메스로보틱스, 200억원 규모 자금조달 추진…전환사채 발행·유상증자 결정",
+     "cat": "Finance",
+     "source": "CBC뉴스",
+     "pub": "2026-12-01T09:15:53.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pT3NDNU1Pd0JJYzBJMmxTbm5kU0ppNHhHenN3V1YwRm5Mc1NhU0FRZ0JmNTBuTDFWRFVKY3JWM3FHU3ROQzNLZ3F1SmV1QmxOcFgzdHF2Q2tQX1dzeVZRcnBlZjUtTWJx?oc=5"
+    },
+    {
+     "title": "성주군, 2026년 경로당 읍·면 분회 및 회장·총무 회계교육 실시",
+     "cat": "회계",
+     "source": "불탑뉴스",
+     "pub": "2026-12-01T09:10:08.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGOFQtQUFYSjNyUzhwdGpCOFZXVUVXemxWclVVU0FVT3RXaVROcHlDOXA3b1d1MTdMekFMSHV0TTlkdkZ4UUNSVjgyTFNOVVZFd2R0LXpUU1VUS3dqTWc?oc=5"
+    },
+    {
+     "title": "프랑스 곳곳에 스며든 K-컬쳐...탈춤·민화부터 K-뷰티까지",
+     "cat": "화장품",
+     "source": "재외동포신문",
+     "pub": "2026-12-01T09:09:58.000Z",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOQmlveVVyUFJuME42dUt3WXphcnVVYVNHQnhKVFl2T0RQRUdCQlBwa3Z3cG5FcEVMUDVzOXpTVUpRaGZIQS1PRUlfa0p6czJ5RGMyTUVubUlGVWt3ekJTTy10Q1R3d2tBZDdQeg?oc=5"
+    }
+   ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "Missouri state auditor starts audit of Schuyler County",
+     "cat": "회계",
+     "source": "KTTN",
+     "pub": "2026-12-01T10:20:14.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNamI0NkEyWldEb2YtM3Jkc2RvbHF5SEYyMzg4dGwycUdpR1oxUnNadGJJUENPd3hpeXBGcU40VnF3bF9Wc2lRcmdablRfbW9CTWZIZGNXNWtrWkVzTENxNkdmeHZxZjBLZV9HN2N3NTFpeG1SRWYyWVlCd3pkWGVEUVdR?oc=5",
+     "lang": "en"
+    },
+    {
+     "title": "Armenian civil society groups call for revisions to Tax Code amendments (PAN.am)",
+     "cat": "세무",
+     "source": "PanARMENIAN Network",
+     "pub": "2026-12-01T10:07:14.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE93R3Z2Y2QwT00ycUVVUlFtUXAwb2FPelhHOUJDeHhkaXZnUUF3c3JJSXMtcENSdWJySURHTnR5WjR2dw?oc=5",
+     "lang": "en"
+    },
+    {
+     "title": "Where AI in Accounting Actually Has to Earn Trust",
+     "cat": "회계",
+     "source": "Unite.AI",
+     "pub": "2026-12-01T10:04:20.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12SWhuMnBxM041RnZVcWtyQlZCcGdkMC1ZRWxSSlh4VTktLUNuZzlpVldDZDUwVnFLejFJeFp2dkUzN1VrbmZieGwzSUkwNmxiN3Bsb09rSXQtUkIwcUNRQVpLSUpVa1F6ZEdZdW1IQ0VYQXVpUU5fVmN3?oc=5",
+     "lang": "en"
+    },
+    {
+     "title": "Ontario Liberals call for partisan ad ban ahead of auditor's report",
+     "cat": "회계",
+     "source": "Yahoo News Canada",
+     "pub": "2026-12-01T10:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tTHpqRnloNHJOcU1fRkF4d1FtTEZPNXN5UXJISFF3em5DZlhzREprZ2F3eDE2WUgyOV9tb0swWWdGRjEwZEJWbUpGUEVOLVlMSF9GbDZabExodnNTS1JJN1l2UWYzRElNUENIU2p1XzgwcjhGV3hPZzhPZGU3UHM?oc=5",
+     "lang": "en"
+    },
+    {
+     "title": "Why Your Business Needs A Strategic CFO, Not Just A Financial Reporter",
+     "cat": "경영",
+     "source": "Forbes",
+     "pub": "2026-12-01T10:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZDVTZFI0UzBpVm5EN3N3ZC1zTjBHTEJBVVlXT3pXTUNQMGJobnN0SmcwUDBnd0NuazZYOFN6WFBmTENPbkNSSGt2dnUtdS0xNXFpclhOYWlqcWxnQ0VObWNQWDF5VTZDMEJPeXBmWjR3YkxqRTA4UnFvUmlPV05UdldLWkpfWVRRVC1ZdW5WZ1ZxTEgzbG9lWGlENFBmdklCN3NFVzlwX1phb3Jub0toak1SR003N2FQbjJSOWEyRENaWUk?oc=5",
+     "lang": "en"
+    },
+    {
+     "title": "Daktronics appoints new CFO",
+     "cat": "경영",
+     "source": "Installation-international",
+     "pub": "2026-12-01T09:56:20.000Z",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSmFjRnhhMmhvNHI0WndoYTJTV2FtM0xqd2ltMFVMNmk2WlVvZS05N3ZYTndYV1RJUXhLQ0lZVlpPOEJqN3lkdW1sdkc4R0RaMENFVTVyRzNJeVE4Q1dOV01oT2ZkRFBQRU5QdkJ5NWYzWS1aM0FMREhpU252UmlSdGNvYw?oc=5",
+     "lang": "en"
+    },
+    {
+     "title": "Lockton Sime taps Hanny Aguswan Ong as CFO",
+     "cat": "경영",
+     "source": "InsuranceAsia News",
+     "pub": "2026-12-01T09:55:04.000Z",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NTTZmQnlhWHZrQWpVbVk4Z2N2MVNRUHlVcnluMkdkMEgyZnFrVThHamtpb0xIRFl6Um5JVVRxT3hYVm5iWUlSa2xqY2NwYkdHMUNPNzlyZ3VtZVI2YlJ0Vmczd3lFMkR0ZTYyLThRbHV3RFEwUEExd2ZKVFJhZw?oc=5",
+     "lang": "en"
+    },
+    {
+     "title": "Rent Your Home for 14 Days a Year and the IRS Never Sees the Income. Business Owners Rent Theirs to Their Own Company",
+     "cat": "세무",
+     "source": "Yahoo Finance",
+     "pub": "2026-12-01T09:54:25.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYmpENjQ2ZVp3VjFjY0FCRzBNSll0UGVxeXJpbjFxMHh6VXBwQkdNNHFDbl9aZnFybUU1ejRvZGlqY3RXSzB2LS1Fck9tS05IOGJVaDVpa3QzTEFibjFPeTJFR1A2VC1vOVJfSUNuY2tKZ29FLUsxaFJvZmFVdWNvWTQxblJZVWhsVXEw?oc=5",
+     "lang": "en"
+    },
+    {
+     "title": "Are stimulus checks coming in December? Track IRS, PA rebate payments",
+     "cat": "세무",
+     "source": "PhillyBurbs",
+     "pub": "2026-12-01T09:50:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYlBMTFZFSEU4aEhOY0c1ZF9xZm5idHVVN0VTMmxld0lqZDZRRVg1R1dBbnh6LXZ3UkZGS2p3ZjNNeDF6QlJMeHlXNm55a0l4WncxVnhfYV94VTA5RlJkLXVhYkt0ajlTSllDYTZTeTJEeXlEbzFuZ0MyTk9mTEF5bjRSQlFhNVNUQVRHVXZuNWkwTTlIMEU3ZnY3WHJROUZvRWJoS2JPS1dUdUNzQ2h3VlllYUs5S091SkhOUWM5ZWpVVUU?oc=5",
+     "lang": "en"
+    },
+    {
+     "title": "China Dredging Calls Meeting on Proposed Auditor Appointment",
+     "cat": "회계",
+     "source": "The Globe and Mail",
+     "pub": "2026-12-01T09:10:25.000Z",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYUt5WV8xTTlKU1Y5N1ExVVdZTTJvMTBDaFR1bmcwaEY2UURpWnlDSXZzRUt0RU81d1QyQVJsYVIzZkFEWWduMG1jQ0k2RFUtd2RuazVwTzB0aEpIT0ZuMFZhMTNMcUZyRDlZcTFlLV9rdGZaMTl1UjVDYXpzZmNnR2o1SVNYSnRPclMtYktQSDdrZ1QtRU1ERlY5MEhlYVdZX3UwNDFzUm9fbmRpNllpNHdDZGk1X2RDUUR3aTJvM0laR1FBQzlMelZDYzJUY193SWNIQk9LYlo?oc=5",
+     "lang": "en"
+    },
+    {
+     "title": "Australian miner Greatland bags Northern Star's former CFO Gurner",
+     "cat": "경영",
+     "source": "Mining Weekly",
+     "pub": "2026-12-01T08:59:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVGxpS1FLcGVTZHNDdm5zbktCMnhmeXowNzlrNEZXbU1LSExUYTBJejJ4SXNJZUZ2a0RaODZGTzhfQTRSaHIxTFpmZTV3V3FFM01lYjY5VHh2SktnVk1fOFNWZjZPZi1LdTV2WXhzZDJDRTlsNEhJY0ZWcnVSXzRrYndvQmxQRHlGdEJYdHhTei1QTmUwYm1ZZ0h2a09XX3MtcjUtOGhKVGV0MUthUG15V3RB?oc=5",
+     "lang": "en"
+    },
+    {
+     "title": "Government cuts corporate tax rate for textile sector to 15%",
+     "cat": "세무",
+     "source": "Textile Today",
+     "pub": "2026-12-01T08:37:30.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUUgxd3U4NkNyYnBUVEg3UkV0RWxNc2pnZ1ZBTmpyN3NTQ2NDMmxoOVlfSndSMjYzb2xFTng0WU5MU3FHMGR6ci1nZWNJR3VIdTN2SXl4Uks2eGdfUTdlb0pPQnFlMHU0YjhQR2F5QndsTkpjVXpBeHlKdlFwd1JYeF92SDR5VjdScS1CbEF2QWRtUUZ3X0E?oc=5",
+     "lang": "en"
+    },
+    {
+     "title": "AI Drives Microsoft Levered Free Cash Flow Down By 98.9% In 12 Months",
+     "cat": "Finance",
+     "source": "Forbes",
+     "pub": "2026-12-01T04:38:27.000Z",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOXzd0cHJUQnpiN0JRb0ZveXJYX0h6WDJKTzhvSU1zclBMWWJuVklTLTBWeEpNbVM5X1A0cGxobjZ0LUZHZXpDb2V5VTBsOF9sUkYtbWRiZzllbkZFa0g1MGVaUjB5djNKTWxMMXFJZEgtX2cxdzhKOWFJblhGS2VVU1ExT05hWnFqdWsteXRGLV9jX2NkbTRSRUtKbDd3ZEY0aHUwVnVwQlR5LUJndUg4eS1UQks1bFJwZEpjcA?oc=5",
+     "lang": "en"
+    },
+    {
+     "title": "San Luis Obispo police search for Ulta Beauty bandit",
+     "cat": "화장품",
+     "source": "Yahoo",
+     "pub": "2026-12-01T03:19:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd1VBaUJzNHBOMUJ0YnhTd0JzckVsZ0pZemNYWjZKYmU5X0ZzSklIREpYSWpNckM0TlVHR1ZtQ0RncVBNNDN4b1h1M2d2SGFIXzFRRFZQMDlfUHQwMUJ1clNoN1FHbDREajd2b29OTU5qNTdnSE53cWtfUzFqVlJEbzQ4NG8?oc=5",
+     "lang": "en"
+    }
+   ]
+  },
+  "eu": {
+   "items": [
+    {
+     "title": "Huma Qureshi co-founds premium cosmetics brand Riceē, launches range of lipsticks on debut",
+     "cat": "화장품",
+     "source": "BusinessLine",
+     "pub": "2026-12-01T10:09:34.000Z",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd19oWWRjaTdhUnk3a1hqQ1RjNElYYlRZMkU5UEZJMndxY0wzdVBGMmVXQ21JQnZjYkxPdW5hZEctTFI2bzdrTENMTE9jRjBaOENiRE42S1poMGg4UHhTMDJEZFlETW55N1NlbWpLVklCOHBuZVJpMG1WSXlDWEs0Y29XaEQzM2ZPRGhjZlBuVUFhVVVxWjk4Q2VRMWo3VHRVTG9HZmdmZ0JBX3FkQW9mdWRqZl8zLWxqM1dENm5Uc3dKTWE4OTZCcW53LUVZcURJZExfSVFvR3Nqd1VUR3dSYlhxYUx4NVVOTkJuatIB8wFBVV95cUxPY0pxX045TjdRSjBKY3JjQlp1enphR0VqanFwSF84bTlnR2V0eDkzMnFPZU1JWFNrMVU4eXFKLW03c2c4MnNWTjVrM0xtYXJXOGFmeHRYLWtVY0pSNElFdjQ3dWxlLVVBNDJMMEszSUltSEEwRHFxUWFrUjJYRHRxY1FRenlVRkY0WU5RODMxa3RSU21vNXFqRU9MdjlqYkkwT0xqektQWk5OdlpPVTZ2Q0pBOFpQNF85d0lfTWctLWtkcE1KYlRxMkVKeFpOZklCSFhzQ194VGFjajViZXpncE83eEgtX2kwMmpIZFRGYWJfRjg?oc=5",
+     "country": "영국",
+     "lang": "en"
+    },
+    {
+     "title": "Fiscalité : les ETA veulent \"la même ligne de départ \" que les CUMA",
+     "cat": "세무",
+     "source": "l'Agriculteur Normand",
+     "pub": "2026-12-01T10:07:45.000Z",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSEVYVlVaMzZrUTU3M2pVSUNOck9yVERMUk1YaG5CYUIyU29fckNpZlhEbWhySTJOSUNUT1FCempJX2Zadl9PUWpvRkM2TWotWl9pSzVvckRXNmZfTEtHUkR3ZWpLMVRUdEpyb095SHpqSl9WWGFUNDRfUlgyT2w5ZHd0d2ZSZFBOSEdUblRESDQ5c3lwQ0FxRm1Hc3czQ0U?oc=5",
+     "country": "프랑스",
+     "lang": "fr"
+    },
+    {
+     "title": "Où l’IA en comptabilité doit réellement gagner la confiance",
+     "cat": "회계",
+     "source": "Unite.AI",
+     "pub": "2026-12-01T10:04:20.000Z",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iWTFJcWJRYXVwbXpZUGxzNFVPRnY1YlZ1UDBJbl82U0hBOWdXS0gzMXRkR3RNNnFFQ00xZVRna191LVd2ZXhVZmt6X0Z5Z2dtOXJtQzBIZ1dOQVZkNEtlTW55MFRMOG81bGJLTmFrWWplYlhTNkFwWGY0c1JYdw?oc=5",
+     "country": "프랑스",
+     "lang": "fr"
+    },
+    {
+     "title": "Flat Capital nomme un nouveau directeur général ; le directeur financier prévoit son départ",
+     "cat": "경영",
+     "source": "Zonebourse",
+     "pub": "2026-12-01T09:34:17.000Z",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONmlPODc2azRldGlMYlR5R1BMVkNScEMyMjZUcWxGdDIxdG1aY09CVkRwNVN3MG9YRHdSbmtjdmU0bS1wbThBcjFWdDFBWjlEMi1FRmFoaVc0R3FhQVZaR21URTdSa0lHblNyVWs0aU14S0taWFFGakVtNEpYNGkwZE5pVUd2LVI4VG5yTVJhQ2xwWUN0UFRpQWpYc3V2RVBZVFVLb2FPNzBOd0daWlVUYlVUbVJTQ1BXZVJnUHFnWGFYaVllelNvRzdGUUFMWjhLeHA3ZElQS1I4TlROVmU3akgtSno?oc=5",
+     "country": "프랑스",
+     "lang": "fr"
+    },
+    {
+     "title": "Can I ignore an HMRC minimum wage letter?",
+     "cat": "세무",
+     "source": "The Times",
+     "pub": "2026-12-01T09:22:23.000Z",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVU95TVphemN0ZF9xSUc5a2FEaVJxTUtTcE9JZHI4Z0FSckVyS3dNVjlpbzRJR0R6OS12TFRsYS1nMGhtQmNsNDZSai1Mc1RTOTVwNlpBaFhiYmtMbWhuMENYdnNVWTFIdTFVaU5aR3ItaHFmSGp3dkRoNW04ZXhUNUgtOUNCd0FnT3pkUUZ2Rl96ZS1YcFdiQmRkNjVacENTNy02SFpR?oc=5",
+     "country": "영국",
+     "lang": "en"
+    },
+    {
+     "title": "OVH Groupe : nouveau directeur financier et un ex-colonel recruté pour la défense",
+     "cat": "경영",
+     "source": "Idéal Investisseur",
+     "pub": "2026-12-01T09:11:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd2hmdy1IcFVKcHMySTlBUFZXRkZZWWFNenVCTVpxdmhsVHdFQ1dlXzdTcy0tYzY4dFJ0YWtWcVF3cDR3UVlhVmZJTzhhQ2x1XzJsYUlLalJmUHF1TVJ3MUhKZUplYkxOb3AyUF9oa05mWWY1RWZWOU5WT1dRdUNuZHJsaU9wd0NRaTczM2ZPZ1ZweUZaZ3RwdzZCTzM0ZHVQaGJXei01R2Y0WDhrMWZDZC0xemJ4bUd1RDZsQTRoYlpvZmY5aU9vZFA0U25oTTQ?oc=5",
+     "country": "프랑스",
+     "lang": "fr"
+    },
+    {
+     "title": "Teamviewer verkleinert Vorstand: Suche nach neuem Finanzchef",
+     "cat": "경영",
+     "source": "WiWo",
+     "pub": "2026-12-01T08:59:29.000Z",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcmZPUnR2dFZfcVpUTF8zdld5bktHajNSMHNCS2w1Y1BsZ0ltNUstLWp0RUlub0NVZVh4azhJTGYwOWdDVGtYMHI0M2huSG9NdjdOT0xkaGo0cWxmUVh6RVV4TzduVlN5cFI2SnlPNkwzRTU2UG80SlVpdDBzZFNadFhETnlPb1UxcVBfSUNPbWpCNjQwRzIwR2JqcDVoWE9Fc19pZVEzVmJnVTVBcmVNWUhPUmJrY3hlMUg2Ug?oc=5",
+     "country": "독일",
+     "lang": "de"
+    },
+    {
+     "title": "CEZ überträgt laut Finanzvorstand in einer ersten Welle Geschäftsbereiche an neue Gesellschaft",
+     "cat": "경영",
+     "source": "MarketScreener Deutschland",
+     "pub": "2026-12-01T08:42:27.000Z",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNmJpMU14ekVaX3VuNDhBRk5DcU9XMUU0Q1JkS3F5TUsxTGlpYmpFRnk3N0s1SUllMlRmNkRZWUhtcUR5cWJURGdSQ2Q5STlTVHRUaGV1YVhLckNIODliUWtWRENXbDJFemxKXzdub0pfM2F1cTVFQXplcHB0S21fZ3B2UUtZdFdKVWpzQURpRmNJb3R4Qk5DR0pNTHRpbWNha3FxQmhLdGtvejl1TUs5N0hEUXkwMFNTT01YSlp6S3hKRFFMUV81and0Rm9QOHF6ZDVtY2cwbVdiUWE0UXRaUEljQWpyMGFuTGU2ck1aRHV6R2Q4eGc?oc=5",
+     "country": "독일",
+     "lang": "de"
+    },
+    {
+     "title": "Tax Focus podcast: Income or capital? HMRC's consultation on modernising the distributions framework",
+     "cat": "세무",
+     "source": "Legal 500",
+     "pub": "2026-12-01T08:23:24.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPX3V0VXlsN1g4TFJiV0FTQlpMb1dfQnpIcnRjWlkzRlNSUGE5LUJWSy1OT0pYQlltVWpkenlFZUwyQnZlT2FCWW9ZSl85VGlSNnZra0x1MTMzaml3Y1FEM0JmVXRoSVZ3UGgxeXpNT1o5VUZTWGFFVVNVU3l2R285ajI3SzVqTmpwNVFHd0hNMWlKN2lNanMxY1FXM1lzSURQV1M0bWNFQTd5RmxxT19XMko0WUhjejRLYW91QjZlcGhrVU16NmRDYnBfT0N2OG5UTmo0cWlwT3YxTmlMWThMd2ZxOFd6bUFhZldBTGEwM2dyUG05VjBjQVgwdlVsRTNRQ2c?oc=5",
+     "country": "영국",
+     "lang": "en"
+    },
+    {
+     "title": "‘Unlawful’ £10m tax error at Bradford council",
+     "cat": "세무",
+     "source": "Business & Accountancy Daily",
+     "pub": "2026-12-01T07:54:52.000Z",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13dEh6dExDOEZPd01obG9LZXVMaElnbFNjeEdabzVvRkVxRlliY2VyaE14bFFBbnAyUEs3SzRodU91QUlxVVF1Y2tiQjJySmxNRUNEbWYzVVVZamw3QkEzUVVRd3Z4Yjl2TnVmQ09GUXdLVHVSUnVnVF9Teng0UQ?oc=5",
+     "country": "영국",
+     "lang": "en"
+    },
+    {
+     "title": "Nexgram auditor flags going concern uncertainty as current liabilities exceed current assets by RM14m",
+     "cat": "회계",
+     "source": "The Malaysian Reserve",
+     "pub": "2026-12-01T07:53:39.000Z",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOclAtRzdCcDRpOUxLbXNkU0t1cldTTFQ2dEdrbWVGbjBTaVV1S2R0eThqTzNORFFpRW9HaTA3aHd4Z0MyMF9Wc2xrTFBIUGU0X1VfYThfQXlncGltVWp0TnRmSVQtUFdsR0h2M3ZqQkNiZnBTbkdBRnNuNGk0N2VSby1qaXdNNEVLTktLSXV2ZDk0alRZNGwwWUNSUDI1MFVJWURhTU9mMEQzVHJ2azF2aFBWTmpVYUJwWXB0OU1Od1g4M19jcmZZWHp2WHN5dmdTSk1QRjgxUzlkUmtkeUE?oc=5",
+     "country": "영국",
+     "lang": "en"
+    },
+    {
+     "title": "Korean drugmakers see mixed results in cosmetics; acquired brands underperform",
+     "cat": "화장품",
+     "source": "KED Global",
+     "pub": "2026-12-01T07:51:52.000Z",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Lb1dMV2daaEY2VmdJWEZXY2szMlQzdFNERTdmdndhdXNTekk4cUZBRjRkOWd3U0pXb3ppZTVQcFltWEhHbzIxV1NmY2VPM2VnbUJJV1l3V2V4V3pERG0yNlF6QTQ0eUVrajFUcWhR?oc=5",
+     "country": "영국",
+     "lang": "en"
+    },
+    {
+     "title": "Les actions à suivre mardi: TotalEnergies, LVMH, L'Oréal, BNP Paribas, Danone, URW, Forvia, JCDecaux",
+     "cat": "화장품",
+     "source": "ABC Bourse",
+     "pub": "2026-12-01T07:39:24.000Z",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNUlkaFN5Z2V2bkpoN1hoRFhuUk56ZmJBb0ZORGotR3BOSWVvYno3eTRPazJzSThWUEh6Ul9EOG9BQUVyUzl4WjIxNGlhYTZvYWlWdUwyXzFaZncxVEpWbmpuWmRQelg4LUNVV2VHVnRDYV9LWWpHRzYtZDViNlJrVkU5OFQtLUl5LUtGVXd4WkljdkozZG5qOGU5Mjg3dXJLWGdwYkdIa1lqaFA0REtvTHNyTnhlQQ?oc=5",
+     "country": "프랑스",
+     "lang": "fr"
+    },
+    {
+     "title": "Toutes les femmes de plus de 50 ans devraient s'offrir ce duo de crème l'Oréal qui réduit les signes de l'âge",
+     "cat": "화장품",
+     "source": "Paris Match",
+     "pub": "2026-12-01T07:00:24.000Z",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR3hTY1FlNlhhNktybzhrN092X0tEdXE4SXIzd1hTc3dESmNSeldLQWNPeG0wb0U3YkZQcl96UkFjTUJfdTFtZlYycUVxUk5KV2RYUExTdTBtY3ozdVF5SW16T3NfNGtNb1ZCUlcyZzQ5Ni1tUUVZUHVSNEJiTHdjRThENFFpeUVLUEJWR29WdnhuVXIzMG1uNWI2YS1DYTQxeG9kN0Z1anprSVFxQjBwWEIzaFZkOGRjSlhkNkhqNnhBdlNUOUNGcFJLNkhoSnlnVF8ya0theWN2Y2ZqT0JyMU93?oc=5",
+     "country": "프랑스",
+     "lang": "fr"
+    }
+   ]
+  },
+  "jp": {
+   "items": [
+    {
+     "title": "J-Beautyを支える化粧品研究の発信力を強化 化粧品研究開発専門誌『Cosmetic",
+     "cat": "화장품",
+     "source": "ニコニコニュース",
+     "pub": "2026-12-01T10:21:21.000Z",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uRXdReTlqTXdkU3FkNjUwajgtR2psR2w4MzYtd1BJZmpHczEzanE5OHA4RTMwSnJnSmFHcTRnWTlobUMzcC1zVm14eldYLWc3MG5DU2ZPY0hMYndQSzFneXBBa05kX296a3NvMDE2a2NmX2Z4eHR5Wg?oc=5",
+     "lang": "ja"
+    },
+    {
+     "title": "美唄市不適切会計 前市長らの市民団体が百条委設置を陳情",
+     "cat": "회계",
+     "source": "北海道新聞デジタル",
+     "pub": "2026-12-01T09:57:35.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wOEpLWVNJdVBkSjY1dERJUmpId0M2RzFNWEFYMlB0SXotVWlwV1c1Qy1DZU5tMWUydW9iQ1lSMzFQcnRBQmt0VnlrRDY4cF83ZWozelRtY3Fvdw?oc=5",
+     "lang": "ja"
+    },
+    {
+     "title": "美唄市議会、決算を全会一致で不認定 不適切会計、市の対応を批判",
+     "cat": "회계",
+     "source": "北海道新聞デジタル",
+     "pub": "2026-12-01T09:52:44.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85akVnX29mVno3WnhEQ08zWkVJTDZvUDFSOHNodnhrRUw2OFZlVWUwN3lCUmRIQ2I4cy1TdkhMMHFGLU9XTlhSdEpRT0M0SmNheE5SVjZQeF8zQQ?oc=5",
+     "lang": "ja"
+    },
+    {
+     "title": "賃上げ税制維持の提言、「しっかりフォロー」と城内経財相 成長会議で",
+     "cat": "세무",
+     "source": "Reuters",
+     "pub": "2026-12-01T09:38:01.000Z",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPajNRSVVjOHZ3N19IbUEzeXZEUkZKeWJ0TWF3UXdqSjJfTEZMamdCeW1rSEQtbDRFOUg2VzJCMmZ2cTRackVCek5acGpKVTJnd2p3aTNld0JuM3pyckVzVkZvejRoN2tJamMxOU02eWVFLXZwNklZYS03UTUtbmtLYUFVYlNVZw?oc=5",
+     "lang": "ja"
+    },
+    {
+     "title": "【アナリスト評価】資生堂、レーティング中立を据置き、目標株価4,090円に引上げ（日系大手証券）(アイフィス株予報)",
+     "cat": "화장품",
+     "source": "Yahoo!ファイナンス",
+     "pub": "2026-12-01T09:26:54.000Z",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNWZVSEc5ZmM0SnZzemYwSWF4czdYaXlBN3NaWGR4TUtNRXc3NHZhY2s3WXhoWG14R1JWbjFHcmVmSzA2MmlaSFlTSklROWZjVDJKR3dzM2xhRFp5WGE0RVkzOHVYSzl6aFU0endSUWJib0dDWThWMi10SGkzaUhEYUhIdERNR3c?oc=5",
+     "lang": "ja"
+    },
+    {
+     "title": "【決算速報】伊藤園---27年4月期2Qは増益、経常利益は12.3％増(フィスコ)",
+     "cat": "경영",
+     "source": "Yahoo!ファイナンス",
+     "pub": "2026-12-01T09:18:09.000Z",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZlBVVC1VUXFtbVJEcmRNckhfSGlRS0JfaWlybEJMcDJJTVg4R3pld2R0Q1NZdWV5UVNjeTREVWpTVlBiMm5sNmdWeXdfaS1MUWhRZ1M1anIxeHhtX21BSG10QWtUdnQtMU5NYTNHTjgyVklXSzJHTDRSZTNEWUtHWmF4SE83b00?oc=5",
+     "lang": "ja"
+    },
+    {
+     "title": "セルフ化粧品の“3年の山場”を越えた「乾燥さん」 乾燥ケアを軸に成長、次は“現代的な敏感肌” に着目",
+     "cat": "화장품",
+     "source": "Yahoo!ニュース",
+     "pub": "2026-12-01T09:00:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBteVRMSzVCdk92NUFMQldDTTRlVzJFMEVEekNDTkowY0pEdGhGcHo3ZE5sNE9RdDN1cWlPSnF5cmxhbXMxLXpPWk1FeTRObS1aalQyTjY3dGdyMjF6Yi16Vk9IWjYwOWRWamUxRGF4SlRzWE1JUEpNeUNCQnQzMHM?oc=5",
+     "lang": "ja"
+    },
+    {
+     "title": "Amazonの決済レポートから振替伝票を自動登録 「セラー管理くん」がマネーフォワード クラウド会計と連携",
+     "cat": "회계",
+     "source": "コマースピック",
+     "pub": "2026-12-01T08:54:51.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TV3VlbDlad05OaERYZk9vSEdaWTFhQ3E1VmQtM09LcTNQeFhuemktYkVSTXdfVVZseXhKVFRnOUQzeGY4RENuU2xoWXdHRDVVMm9vSVFuWQ?oc=5",
+     "lang": "ja"
+    },
+    {
+     "title": "関西エアポート中間決算、中国需要急減で減収減益",
+     "cat": "경영",
+     "source": "航空新聞社",
+     "pub": "2026-12-01T08:30:34.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB0Y2RRUERodHMxZ0l4bzlWbkF1U0xxb1ptbWdhU3JhRXJ5ZnV6TUNOWjNiVVVxVmxrSXdWVE9kR1djRzlNNm8xNA?oc=5",
+     "lang": "ja"
+    },
+    {
+     "title": "議会だより＞基山町議会が定例会開会 一般会計補正予算案3億2896万円など12議案を上程 | 行政・社会 | 佐賀県のニュース",
+     "cat": "회계",
+     "source": "佐賀新聞",
+     "pub": "2026-12-01T08:30:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HWHhDM0t1WjhheGs2OUhvVmFXMzJYOEJ0ZHBRQldWamM5M3JfZjBGVFlldjVid1I1eFI1SnRyZklpamRaSkZtUWw3OG12dkNOODBNaFJB?oc=5",
+     "lang": "ja"
+    },
+    {
+     "title": "オーストラリア住宅市場、1980年代以来の深刻な低迷－金利上昇と税制変更で需要減退、ピークから8.5%下落",
+     "cat": "세무",
+     "source": "TBS NEWS DIG",
+     "pub": "2026-12-01T08:26:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YSmFzTHJpN1V0em54cXdQOS1iTW4waUpEVWtNN3c1NzdranhjSHNGcGVscnR3RGtSSUFYT2FiOWhqbWRqRE9vYk04cmZQVWdzUGxPQzVQQk00OFZmTU9tNUVoQW5VNDJubmQxY0JFTFFsMm9S?oc=5",
+     "lang": "ja"
+    },
+    {
+     "title": "タグ: 資生堂パーラー",
+     "cat": "화장품",
+     "source": "ケンオー・ドットコム",
+     "pub": "2026-12-01T08:02:24.000Z",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUE1HanlZMVFMbDl0MExLekN4QkpBWU5MZ3p4Z0xRSmdXb2pqMm1nRzAzUi1Pc0pjSzgydFZ3bElDMWViZFk2OG1OWUktc1cteDdGTERqM2NGNXNuZ2R2UHozN2ZhXzN3X0JxMUZRTEkyU1VvQ1drSDdlMlQ3MmdCX3pJY3JQanptY243Q2xTVHIyVEt6M2ZDcW5rQQ?oc=5",
+     "lang": "ja"
+    }
+   ]
+  },
+  "cn": {
+   "items": [
+    {
+     "title": "从“事后纠错”到“事前预警” 通州湾税务让合规“体检报告”成为纳税人的“纠偏手册”",
+     "cat": "세무",
+     "source": "Sohu",
+     "pub": "2026-12-01T09:52:05.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ3Q3eGJJTVIwNTNXdFpKZU5BYjNUN0Yxa1cwVFFWMU5aNm9YZWFKNlFjNjZiVTd3anpCX3V3S3RLaEgzaXlBY0hTRUlIVHBhaXNsV1M2Z3d4ZUF6R0cwYzFkNzhvcnZ6VDB2VU5jU3NvbkpSMHJEeUltY2RacnotRUdMRzNXNlpHU0NmZw?oc=5",
+     "lang": "zh"
+    },
+    {
+     "title": "【基层工商联】靶向发力优服务 精准赋能促发展 甘井子区工商联举办重点群体创业就业税收优惠政策专题辅导会",
+     "cat": "세무",
+     "source": "手机新浪网",
+     "pub": "2026-12-01T09:37:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45OU9oQXpZVzdMM28tZ3pWTEpPVTNIUm9UR29sQ2xxS09MeV9ZdHU5LWxkamVyanFZTHpuT2NSR3VDX25wWTZ6Snd5U0pHVUlJTnRDLWozRzVqQjVsbDBQWGdMTVJhbVFmUlhlMy1NU2tET3NVMjczRGV1QnpHaUk?oc=5",
+     "lang": "zh"
+    },
+    {
+     "title": "开品难，增长慢？2027的美妆生意，要先把品类研究透！",
+     "cat": "화장품",
+     "source": "微博",
+     "pub": "2026-12-01T08:43:21.000Z",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONXFRRS1Galo2TWdBMzNpVDV0S0lvampPUW9VeGFaTURyX1RTREJ0d3VKMVVFODN4Qy00N2xKNXluaER4U3lSYXZYVGRDdGpWQWN4dVBDMTQzRUplSEhrV1AwdDFsY2dGQ2gzdnhRZno5RHBqb05fRGpvbWV4RHI0UzNMaUY?oc=5",
+     "lang": "zh"
+    },
+    {
+     "title": "山西税务精准服务保障供热企业平稳运行",
+     "cat": "세무",
+     "source": "Sohu",
+     "pub": "2026-12-01T08:18:00.000Z",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUE9sSHA3dWg4SjZzYnFMVEwxeE9mdnpteFR5YS1MZUltYndVUFpneHBOSGdSeWcxeng2cURCaHNDZDFqRGJhNHM2YTZ2NmJjT0FPdkd0NzFiOU54NEt6UEg3Qnl4dnlkNVVLeEFZVlZCVHc5Ykpycl9SaFZiNjMweTdPN0FZcGF5Y05xVw?oc=5",
+     "lang": "zh"
+    },
+    {
+     "title": "29岁杨童雨出任联席CFO：锅圈此番布局藏着四重考量？_生活消费_财经",
+     "cat": "경영",
+     "source": "证券之星",
+     "pub": "2026-12-01T07:52:14.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54cjYyOVRHNTRDVEZndHdraFVyaFVRYjhteUVfYS1keDhpWEowY1dLVDlqSUZGYmtqMndDZXZUTjJETmJEZGpxVzZVSk40THJycXdJeE0yeTduVlRLdFFfWg?oc=5",
+     "lang": "zh"
+    },
+    {
+     "title": "小螺号丨发明专利、学术论文全靠“编”，美妆品牌别把“伪科研”当捷径",
+     "cat": "화장품",
+     "source": "新浪新闻_手机新浪网",
+     "pub": "2026-12-01T07:28:09.000Z",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSU1FU0NlSmtTSjVicnpLNnEzMjlRLU9iZ0FnUDJURmx3NXJ1c1FBUlM1WmphOVo1VHR5azRqMFRnTmdRaC1hZFh0SS1JNkRhSXY3OHBLTnU0WkdSX193dmZsa3hWMW83eTkwLXFtVndLb1FjbUhQd0lmSUFqLUZidXZEUk00TW5LejlIV001UlJfb1cz?oc=5",
+     "lang": "zh"
+    },
+    {
+     "title": "29岁锅圈董事长女儿出任联席CFO，还配了个57岁老将",
+     "cat": "경영",
+     "source": "野马财经",
+     "pub": "2026-12-01T07:14:52.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtT0w0dXJpekpudnFDR2tXVXF4XzNBcWJENldVMUJKTHlZNEtsLU5wdmN2cXNhUVJ5Yk54eHhsNXFFMUloZnFHeUZ6eVFqLURrQmdkQWliR0t3X2dYZkFfcjF3?oc=5",
+     "lang": "zh"
+    },
+    {
+     "title": "自行编造发明专利、科研成果宣传化妆品，广州歆选生物被罚",
+     "cat": "화장품",
+     "source": "Sohu",
+     "pub": "2026-12-01T07:12:40.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUmVKd3VyMjd0bUljWWlKNDFuN3VWbUZ1QWtVeEFueDdzR1pGVldNUThDcmpwRVE4cGk4VHpQVUVlWWxQQWpTUjA0d1VJLW5LYWJ6Y00ydWJsbTdXVXN5SHkwU3MxWG5DU2tmcDIwZFlTQWxvQ2RQTTFIb1FpSUlHVzYyRzdKaXNu?oc=5",
+     "lang": "zh"
+    },
+    {
+     "title": "今天上线！随机折扣最高立减1000元！服装鞋帽、 化妆品专属消费券来了2026-12-01",
+     "cat": "화장품",
+     "source": "上海市人民政府",
+     "pub": "2026-12-01T06:54:07.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObTFVUktwQk5XRUQ3SndReXFrZml4RHZTcGhoZDgwaWprWXVqVkVkbjEtc0IyNXRORzJwdWtGVjhDOG14NlNtMlVmMkN1bTY2UmhpZFUxaTRjMXZUaU52VFRWRWpCdW5Pa2tEZU14ZnI5VVdjS3pZU1FUaWJ6Q19XMTFjT3RWMkktRkE?oc=5",
+     "lang": "zh"
+    },
+    {
+     "title": "美妆板块走软 毛戈平（01318）跌4.81%、上美股份（02145）跌2.94%-证券之星",
+     "cat": "화장품",
+     "source": "证券之星",
+     "pub": "2026-12-01T06:46:13.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zdEhRSGVfTldMcWl3eWMwMFlJM1k0NjRBTXlvbm0wYzk3TlR5Y2FEYTRSZFh1N1VieUNqb3M1ajNSNnBubzZtVVhPbXRhdWVlaVR6QjRCamU4aC1fV0E?oc=5",
+     "lang": "zh"
+    },
+    {
+     "title": "多空辩论更新：白云山3.91亿出售应收账款，现金流改善与利润承压分歧",
+     "cat": "Finance",
+     "source": "证券之星",
+     "pub": "2026-12-01T06:13:21.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MeFdPTnpGczFWVW8xa0gxeWlVdGhVLW95V3dCVlM2T0NoaUttOUF4TlhwdUM2UnhKWC1vc3NoaUhBdHdyUjlfcWxkRVpOSlJYeWJsZ2VHcC1ycUxRZG5VWlJR?oc=5",
+     "lang": "zh"
+    },
+    {
+     "title": "多空辩论更新：鸿特科技审计机构签字人两次被监管，治理瑕疵与亏损扩大的分歧",
+     "cat": "회계",
+     "source": "证券之星",
+     "pub": "2026-12-01T06:00:11.000Z",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YR0RBNEhmVzZ4bklvSDk1V0U0a0lDOG9qRWhoOHJHSzFleld4N0pMVWlhZFBrREJ4YU1vRGJwY29XS28zM2xOV3J1S056Qzc0d3Fqek1sWjF0SUgxLW9uSTZn?oc=5",
+     "lang": "zh"
+    }
+   ]
+  }
+ }
+}
